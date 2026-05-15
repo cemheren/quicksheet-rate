@@ -1,0 +1,8 @@
+{
+  "name": "rate",
+  "version": "1.0.0",
+  "prefix": "rate",
+  "description": "Freelance hourly rate calculator — shows minimum viable rate for target income",
+  "entry": "dotnet run --project RateExtension.csproj",
+  "minProtocolVersion": 1
+}
