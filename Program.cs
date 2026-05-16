@@ -85,7 +85,7 @@ static void HandleActivate(string id, JsonElement parms, JsonSerializerOptions o
         new { r = 3, c = 1, v = $"Mo net: ${monthlyNet:N0}" }
     };
 
-    var response = new { type = "cells", id, cells };
+    var response = new { type = "write", id, cells };
     Console.WriteLine(JsonSerializer.Serialize(response, options));
     Console.Out.Flush();
 }
@@ -93,7 +93,7 @@ static void HandleActivate(string id, JsonElement parms, JsonSerializerOptions o
 static void SendError(string id, string msg, JsonSerializerOptions options)
 {
     var cells = new object[] { new { r = 0, c = 0, v = $"⚠️ {msg}" } };
-    var response = new { type = "cells", id, cells };
+    var response = new { type = "write", id, cells };
     Console.WriteLine(JsonSerializer.Serialize(response, options));
     Console.Out.Flush();
 }
