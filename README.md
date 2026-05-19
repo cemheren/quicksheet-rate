@@ -50,7 +50,7 @@ The 1.15× benefits multiplier covers health insurance, retirement contributions
 
 ```bash
 cd ~/.quicksheet/extensions
-git clone https://github.com/cemheren/quicksheet-rate
+git clone https://github.com/Deskworks/quicksheet-rate
 ```
 
 Then restart QuickSheet. The `rate:` prefix will be available.
